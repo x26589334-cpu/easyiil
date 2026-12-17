@@ -2,3 +2,4 @@ User-agent: *
 Allow: /
 
 Sitemap: https://easyiil.co.kr/sitemap.xml
+Sitemap: https://easyiil.co.kr/sitemap-schools.xml
