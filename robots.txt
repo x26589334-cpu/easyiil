@@ -3,3 +3,4 @@ Allow: /
 
 Sitemap: https://easyiil.co.kr/sitemap.xml
 Sitemap: https://easyiil.co.kr/sitemap-schools.xml
+#DaumWebMasterTool:5b6366b74d8dc2d52aaa24fce0fee2666dbcf69a5d60b7b2fbd23dc93e7ee8b2:NL+/hHI9BCi+CkEzk7qTug==
